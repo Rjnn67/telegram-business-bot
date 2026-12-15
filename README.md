@@ -28,7 +28,7 @@ A ready-to-use, customizable Telegram bot built for entrepreneurs, shops, and sm
 - *Note: This is a digital source-code product (hosting not included). Requires a Telegram bot token from @BotFather and a Python environment.*
 
 - **Source code:** Private repository (not public)
-- **Buy [https://www.primeoracles.com/products/universalnyy-telegram-bot-dlya-biznesa]
+- Buy [https://www.primeoracles.com/products/universalnyy-telegram-bot-dlya-biznesa]
 
 ---
 
